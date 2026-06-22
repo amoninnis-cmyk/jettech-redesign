@@ -1,0 +1,1933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Jet Tech Power Washing | Long Island's Pressure Washing Experts</title>
+<meta name="description" content="Professional pressure washing services across Long Island. House washing, driveway cleaning, deck restoration & more. Family-owned, licensed & insured. Free estimates."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0A1628;
+    --navy-mid: #112240;
+    --jet-blue: #1E90FF;
+    --jet-blue-dark: #1470CC;
+    --jet-blue-glow: rgba(30,144,255,0.18);
+    --white: #FFFFFF;
+    --slate: #8A9BB5;
+    --concrete: #F2F0ED;
+    --concrete-dark: #E4E1DC;
+    --text-dark: #1A2332;
+    --text-mid: #4A5568;
+    --gold: #F5C842;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--white);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* ─── STICKY TOP BAR ─── */
+  .topbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(10,22,40,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(30,144,255,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    height: 64px;
+  }
+
+  .logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.7rem;
+    letter-spacing: 0.04em;
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+  .logo-icon {
+    width: 36px; height: 36px;
+    background: var(--jet-blue);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem;
+  }
+  .logo span { color: var(--jet-blue); }
+
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+  .topbar-phones {
+    display: flex;
+    gap: 20px;
+  }
+  .topbar-phone {
+    color: var(--slate);
+    font-size: 0.78rem;
+    font-weight: 500;
+    line-height: 1.3;
+    text-align: center;
+  }
+  .topbar-phone a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.88rem;
+    display: block;
+  }
+  .topbar-phone a:hover { color: var(--jet-blue); }
+
+  .btn-primary {
+    background: var(--jet-blue);
+    color: var(--white);
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    white-space: nowrap;
+  }
+  .btn-primary:hover {
+    background: var(--jet-blue-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(30,144,255,0.4);
+  }
+  .btn-large {
+    padding: 16px 40px;
+    font-size: 1rem;
+    border-radius: 8px;
+  }
+  .btn-outline {
+    background: transparent;
+    border: 2px solid rgba(255,255,255,0.4);
+    color: var(--white);
+    padding: 14px 36px;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s;
+  }
+  .btn-outline:hover {
+    border-color: var(--jet-blue);
+    color: var(--jet-blue);
+    background: rgba(30,144,255,0.08);
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 100px 5% 80px;
+  }
+
+  /* Pressure stream signature element */
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -10%;
+    right: -5%;
+    width: 70%;
+    height: 130%;
+    background: linear-gradient(
+      135deg,
+      transparent 0%,
+      rgba(30,144,255,0.03) 30%,
+      rgba(30,144,255,0.09) 50%,
+      rgba(30,144,255,0.03) 70%,
+      transparent 100%
+    );
+    transform: skewX(-8deg);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    top: 20%;
+    right: 8%;
+    width: 42%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--jet-blue), rgba(30,144,255,0.3), transparent);
+    border-radius: 2px;
+    animation: streamPulse 3s ease-in-out infinite;
+    pointer-events: none;
+  }
+  @keyframes streamPulse {
+    0%, 100% { opacity: 0.6; transform: scaleX(1); }
+    50% { opacity: 1; transform: scaleX(1.04); }
+  }
+
+  /* Diagonal grid lines */
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(30,144,255,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(30,144,255,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+
+  /* Extra pressure streams */
+  .stream {
+    position: absolute;
+    height: 2px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, transparent, var(--jet-blue), transparent);
+    pointer-events: none;
+    animation: streamDrift 4s ease-in-out infinite;
+  }
+  .stream:nth-child(1) { top: 35%; right: 5%; width: 30%; animation-delay: 0s; opacity: 0.5; }
+  .stream:nth-child(2) { top: 55%; right: 12%; width: 22%; animation-delay: 1.2s; opacity: 0.35; }
+  .stream:nth-child(3) { top: 70%; right: 3%; width: 18%; animation-delay: 2.1s; opacity: 0.3; }
+  @keyframes streamDrift {
+    0%, 100% { opacity: 0.3; transform: translateX(0); }
+    50% { opacity: 0.7; transform: translateX(6px); }
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+  }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(30,144,255,0.12);
+    border: 1px solid rgba(30,144,255,0.3);
+    color: var(--jet-blue);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+  }
+  .eyebrow-dot {
+    width: 6px; height: 6px;
+    background: var(--jet-blue);
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.7); }
+  }
+
+  .hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(3.2rem, 8vw, 6.5rem);
+    line-height: 0.94;
+    color: var(--white);
+    letter-spacing: 0.01em;
+    margin-bottom: 12px;
+  }
+  .hero h1 .accent { color: var(--jet-blue); }
+
+  .hero-sub {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+    color: var(--slate);
+    letter-spacing: 0.05em;
+    margin-bottom: 24px;
+  }
+
+  .hero-desc {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.65);
+    max-width: 560px;
+    margin-bottom: 36px;
+  }
+
+  .hero-trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin-bottom: 40px;
+  }
+  .trust-pill {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: rgba(255,255,255,0.8);
+    font-size: 0.84rem;
+    font-weight: 500;
+  }
+  .trust-check {
+    width: 18px; height: 18px;
+    background: rgba(30,144,255,0.2);
+    border: 1.5px solid var(--jet-blue);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--jet-blue);
+    font-size: 0.65rem;
+    flex-shrink: 0;
+  }
+
+  .hero-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .hero-phones {
+    margin-top: 48px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
+  }
+  .hero-phones-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--slate);
+  }
+  .hero-phone-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .hero-phone-name {
+    font-size: 0.78rem;
+    color: var(--slate);
+    font-weight: 500;
+  }
+  .hero-phone-num {
+    font-weight: 700;
+    color: var(--white);
+    font-size: 1.05rem;
+    text-decoration: none;
+    letter-spacing: 0.01em;
+  }
+  .hero-phone-num:hover { color: var(--jet-blue); }
+
+  /* Hero right side visual */
+  .hero-visual {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 45%;
+    overflow: hidden;
+    z-index: 1;
+  }
+  .hero-visual-inner {
+    width: 100%; height: 100%;
+    background: linear-gradient(135deg, var(--navy-mid) 0%, var(--navy) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  .hero-visual::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 200px;
+    background: linear-gradient(90deg, var(--navy), transparent);
+    z-index: 2;
+  }
+
+  /* Big graphic in hero visual */
+  .power-graphic {
+    position: absolute;
+    right: -20px; top: 50%;
+    transform: translateY(-50%);
+    width: 520px;
+    opacity: 0.06;
+  }
+
+  /* Stat boxes */
+  .hero-stats {
+    position: absolute;
+    bottom: 60px;
+    right: 5%;
+    display: flex;
+    gap: 20px;
+    z-index: 3;
+  }
+  .stat-box {
+    background: rgba(17,34,64,0.85);
+    border: 1px solid rgba(30,144,255,0.2);
+    backdrop-filter: blur(8px);
+    border-radius: 12px;
+    padding: 20px 24px;
+    text-align: center;
+  }
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.4rem;
+    color: var(--jet-blue);
+    line-height: 1;
+    letter-spacing: 0.02em;
+  }
+  .stat-label {
+    font-size: 0.72rem;
+    color: var(--slate);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  /* ─── SECTION STYLES ─── */
+  section { width: 100%; }
+  .section-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
+  }
+
+  .section-eyebrow {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--jet-blue);
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-eyebrow::before {
+    content: '';
+    display: inline-block;
+    width: 24px; height: 2px;
+    background: var(--jet-blue);
+    border-radius: 2px;
+  }
+
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.4rem, 5vw, 3.8rem);
+    line-height: 1.0;
+    letter-spacing: 0.01em;
+    color: var(--text-dark);
+    margin-bottom: 16px;
+  }
+  .section-title.light { color: var(--white); }
+
+  .section-desc {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: var(--text-mid);
+    max-width: 600px;
+  }
+  .section-desc.light { color: rgba(255,255,255,0.6); }
+
+  /* ─── WHY CHOOSE ─── */
+  .why-section {
+    background: var(--concrete);
+    padding: 100px 0;
+  }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+    margin-top: 60px;
+  }
+
+  .why-left .section-desc { max-width: none; margin-bottom: 32px; }
+
+  .promise-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 32px;
+  }
+  .promise-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--white);
+    border: 1px solid var(--concrete-dark);
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .promise-item:hover {
+    border-color: var(--jet-blue);
+    box-shadow: 0 4px 16px rgba(30,144,255,0.1);
+  }
+  .promise-icon {
+    width: 32px; height: 32px;
+    background: rgba(30,144,255,0.1);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .why-right {
+    position: relative;
+  }
+  .why-card-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .why-feature-card {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 24px 28px;
+    border: 1px solid var(--concrete-dark);
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  }
+  .why-feature-card:hover {
+    transform: translateX(6px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+    border-color: var(--jet-blue);
+  }
+  .why-feature-icon {
+    width: 48px; height: 48px;
+    background: var(--navy);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+  }
+  .why-feature-text h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+  }
+  .why-feature-text p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-mid);
+  }
+
+  /* ─── SERVICES ─── */
+  .services-section {
+    background: var(--navy);
+    padding: 100px 0;
+  }
+
+  .services-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 60px;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .service-card {
+    background: var(--navy-mid);
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 16px;
+    padding: 32px 28px;
+    position: relative;
+    overflow: hidden;
+    cursor: default;
+    transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    group: true;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--jet-blue), var(--jet-blue-dark));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+  }
+  .service-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(30,144,255,0.3);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+  }
+  .service-card:hover::before {
+    transform: scaleX(1);
+  }
+  .service-card.featured {
+    background: linear-gradient(135deg, rgba(30,144,255,0.15), rgba(30,144,255,0.05));
+    border-color: rgba(30,144,255,0.25);
+  }
+  .service-card.featured::before {
+    transform: scaleX(1);
+  }
+
+  .service-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 4rem;
+    color: rgba(255,255,255,0.04);
+    position: absolute;
+    top: 12px;
+    right: 20px;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .service-icon-wrap {
+    width: 52px; height: 52px;
+    background: rgba(30,144,255,0.12);
+    border: 1px solid rgba(30,144,255,0.25);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    transition: background 0.2s;
+  }
+  .service-card:hover .service-icon-wrap {
+    background: rgba(30,144,255,0.2);
+  }
+
+  .service-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 10px;
+    letter-spacing: 0.01em;
+  }
+  .service-card p {
+    font-size: 0.86rem;
+    line-height: 1.7;
+    color: var(--slate);
+  }
+
+  /* ─── BEFORE/AFTER ─── */
+  .before-after-section {
+    background: var(--concrete);
+    padding: 100px 0;
+  }
+  .ba-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .ba-header .section-desc {
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .ba-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .ba-card {
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+    background: var(--white);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .ba-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 60px rgba(0,0,0,0.18);
+  }
+
+  .ba-visual {
+    height: 220px;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+  }
+  .ba-before, .ba-after {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 0.05em;
+  }
+  .ba-before {
+    background: linear-gradient(135deg, #2d2d2d, #4a4a3e);
+    color: rgba(255,255,255,0.4);
+  }
+  .ba-before-sub {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.3);
+  }
+  .ba-after {
+    background: linear-gradient(135deg, #1a3a5c, #0d2444);
+    color: var(--jet-blue);
+  }
+  .ba-after-sub {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(30,144,255,0.6);
+  }
+  .ba-divider {
+    position: absolute;
+    left: 50%; top: 0; bottom: 0;
+    width: 3px;
+    background: var(--white);
+    transform: translateX(-50%);
+    z-index: 2;
+  }
+  .ba-divider-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 36px; height: 36px;
+    background: var(--white);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.75rem;
+    color: var(--navy);
+    font-weight: 800;
+    z-index: 3;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+
+  /* Grime texture for "before" */
+  .ba-before::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 4px,
+      rgba(0,0,0,0.06) 4px,
+      rgba(0,0,0,0.06) 8px
+    );
+    pointer-events: none;
+  }
+
+  .ba-info {
+    padding: 20px 22px;
+    border-top: 1px solid var(--concrete-dark);
+  }
+  .ba-info h4 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+  }
+  .ba-info p {
+    font-size: 0.8rem;
+    color: var(--text-mid);
+  }
+
+  /* ─── REVIEWS ─── */
+  .reviews-section {
+    background: var(--navy);
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .reviews-section::before {
+    content: '"';
+    position: absolute;
+    top: -40px;
+    right: 4%;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 30rem;
+    color: rgba(255,255,255,0.015);
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .reviews-header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .reviews-header .section-eyebrow {
+    justify-content: center;
+  }
+  .reviews-header .section-eyebrow::before { display: none; }
+
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .review-card {
+    background: var(--navy-mid);
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 16px;
+    padding: 32px;
+    position: relative;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+  .review-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(30,144,255,0.25);
+  }
+
+  .review-stars {
+    display: flex;
+    gap: 3px;
+    margin-bottom: 18px;
+    color: var(--gold);
+    font-size: 1.1rem;
+  }
+  .review-text {
+    font-size: 0.95rem;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 24px;
+    font-style: italic;
+  }
+  .review-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding-top: 20px;
+  }
+  .review-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--jet-blue-dark), var(--jet-blue));
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+    color: var(--white);
+    flex-shrink: 0;
+  }
+  .review-author-info strong {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--white);
+  }
+  .review-author-info span {
+    font-size: 0.76rem;
+    color: var(--slate);
+  }
+
+  .review-badge {
+    position: absolute;
+    top: 28px;
+    right: 28px;
+    background: rgba(30,144,255,0.1);
+    border: 1px solid rgba(30,144,255,0.2);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--jet-blue);
+    text-transform: uppercase;
+  }
+
+  /* ─── SERVICE AREA ─── */
+  .area-section {
+    background: var(--concrete);
+    padding: 100px 0;
+  }
+  .area-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .area-map-placeholder {
+    background: var(--navy);
+    border-radius: 20px;
+    height: 360px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 16px;
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(30,144,255,0.2);
+  }
+  .area-map-placeholder::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 50%, rgba(30,144,255,0.12) 0%, transparent 70%);
+  }
+  .map-icon { font-size: 3rem; }
+  .map-text {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.6rem;
+    letter-spacing: 0.06em;
+    text-align: center;
+    z-index: 1;
+  }
+  .map-sub {
+    font-size: 0.82rem;
+    color: var(--slate);
+    text-align: center;
+    max-width: 220px;
+    line-height: 1.6;
+    z-index: 1;
+  }
+
+  /* county pins */
+  .county-dots {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+  .county-pin {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+  .pin-dot {
+    width: 10px; height: 10px;
+    background: var(--jet-blue);
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(30,144,255,0.25);
+    animation: pinPulse 2.5s ease-in-out infinite;
+  }
+  .pin-dot:nth-child(1) { animation-delay: 0s; }
+  .pin-dot:nth-child(2) { animation-delay: 0.8s; }
+  .pin-dot:nth-child(3) { animation-delay: 1.6s; }
+  @keyframes pinPulse {
+    0%, 100% { box-shadow: 0 0 0 4px rgba(30,144,255,0.25); }
+    50% { box-shadow: 0 0 0 10px rgba(30,144,255,0.08); }
+  }
+  .pin-label {
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--jet-blue);
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .area-right .section-desc { margin-bottom: 32px; }
+
+  .county-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 36px;
+  }
+  .county-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    padding: 10px 14px;
+    background: var(--white);
+    border: 1px solid var(--concrete-dark);
+    border-radius: 8px;
+    transition: all 0.2s;
+  }
+  .county-item:hover {
+    border-color: var(--jet-blue);
+    color: var(--jet-blue);
+  }
+  .county-icon { font-size: 1rem; }
+
+  /* ─── CONTACT / FORM ─── */
+  .contact-section {
+    background: var(--navy);
+    padding: 100px 0;
+  }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .contact-left .section-desc { margin-bottom: 40px; }
+
+  .contact-info-block {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 36px;
+  }
+  .contact-info-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .contact-info-icon {
+    width: 44px; height: 44px;
+    background: rgba(30,144,255,0.12);
+    border: 1px solid rgba(30,144,255,0.25);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+  }
+  .contact-info-text label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--slate);
+    margin-bottom: 3px;
+  }
+  .contact-info-text a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 700;
+    transition: color 0.2s;
+  }
+  .contact-info-text a:hover { color: var(--jet-blue); }
+  .contact-info-text span {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--slate);
+    margin-top: 1px;
+  }
+
+  .trust-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .trust-badge {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    color: rgba(255,255,255,0.65);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    padding: 8px 14px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* Form */
+  .contact-form {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 44px 40px;
+  }
+  .form-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    letter-spacing: 0.04em;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+  .form-subtitle {
+    font-size: 0.88rem;
+    color: var(--slate);
+    margin-bottom: 32px;
+  }
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .form-group.full { grid-column: 1 / -1; }
+  .form-group label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--slate);
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    padding: 12px 16px;
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+    width: 100%;
+    -webkit-appearance: none;
+  }
+  .form-group input::placeholder,
+  .form-group textarea::placeholder {
+    color: rgba(255,255,255,0.25);
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--jet-blue);
+    box-shadow: 0 0 0 3px rgba(30,144,255,0.15);
+  }
+  .form-group select option { background: var(--navy-mid); }
+  .form-group textarea { resize: vertical; min-height: 100px; }
+
+  /* Services checkboxes */
+  .services-check-group {
+    grid-column: 1 / -1;
+  }
+  .services-check-group label.group-label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--slate);
+    display: block;
+    margin-bottom: 10px;
+  }
+  .check-options {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .check-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+  }
+  .check-item input[type="checkbox"] {
+    width: 16px; height: 16px;
+    accent-color: var(--jet-blue);
+    cursor: pointer;
+    flex-shrink: 0;
+    padding: 0;
+    border: none;
+    background: none;
+  }
+  .check-item input[type="checkbox"]:focus { box-shadow: none; border: none; }
+  .check-item span {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.7);
+    font-weight: 500;
+  }
+
+  .form-submit { margin-top: 24px; width: 100%; justify-content: center; }
+
+  .form-disclaimer {
+    text-align: center;
+    margin-top: 14px;
+    font-size: 0.74rem;
+    color: var(--slate);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: #050E1C;
+    padding: 60px 5% 30px;
+    border-top: 1px solid rgba(30,144,255,0.15);
+  }
+  .footer-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 48px;
+  }
+  .footer-brand .logo { margin-bottom: 16px; display: inline-flex; }
+  .footer-brand p {
+    font-size: 0.85rem;
+    line-height: 1.7;
+    color: var(--slate);
+    max-width: 280px;
+    margin-bottom: 20px;
+  }
+  .footer-heading {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--slate);
+    margin-bottom: 18px;
+  }
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .footer-links li a {
+    font-size: 0.88rem;
+    color: rgba(255,255,255,0.55);
+    text-decoration: none;
+    transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .footer-links li a:hover { color: var(--white); }
+  .footer-links li a::before {
+    content: '→';
+    color: var(--jet-blue);
+    font-size: 0.7rem;
+    transition: transform 0.2s;
+  }
+  .footer-links li a:hover::before { transform: translateX(3px); }
+
+  .footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .footer-bottom p {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.3);
+  }
+  .footer-bottom-badges {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+  .footer-badge {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.3);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  /* ─── FLOATING CTA ─── */
+  .floating-cta {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 99;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+  }
+  .floating-cta.visible {
+    opacity: 1;
+    pointer-events: all;
+  }
+  .floating-btn {
+    background: var(--jet-blue);
+    color: var(--white);
+    border: none;
+    border-radius: 50px;
+    padding: 14px 24px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    box-shadow: 0 8px 32px rgba(30,144,255,0.5);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    white-space: nowrap;
+  }
+  .floating-btn:hover {
+    transform: scale(1.04);
+    box-shadow: 0 12px 40px rgba(30,144,255,0.6);
+  }
+
+  /* ─── DIVIDERS ─── */
+  .wave-divider {
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    display: block;
+  }
+  .wave-divider svg { display: block; }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 960px) {
+    .topbar-phones { display: none; }
+    .why-grid, .area-inner, .contact-grid, .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .ba-gallery { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
+    .hero-visual { display: none; }
+    .hero-stats { position: static; margin-top: 40px; flex-wrap: wrap; }
+    .hero-content { max-width: 100%; }
+    .services-header { flex-direction: column; align-items: flex-start; }
+    .check-options { grid-template-columns: repeat(2, 1fr); }
+    .contact-form { padding: 32px 24px; }
+    .promise-list { grid-template-columns: 1fr; }
+    .county-list { grid-template-columns: 1fr; }
+    .form-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    .area-map-placeholder { height: 280px; }
+  }
+  @media (max-width: 600px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .hero h1 { font-size: 3rem; }
+    .hero-ctas { flex-direction: column; align-items: flex-start; }
+    .hero-phones { flex-direction: column; gap: 16px; }
+    .topbar { padding: 0 4%; }
+    .floating-cta { bottom: 16px; right: 16px; }
+    .check-options { grid-template-columns: 1fr 1fr; }
+    .reviews-grid { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ─── TOPBAR ─── -->
+<header class="topbar">
+  <a href="#" class="logo">
+    <span class="logo-icon">💧</span>
+    JET TECH <span>&nbsp;POWER WASHING</span>
+  </a>
+  <div class="topbar-right">
+    <div class="topbar-phones">
+      <div class="topbar-phone">
+        Frank<br>
+        <a href="tel:5167765929">(516) 776-5929</a>
+      </div>
+      <div class="topbar-phone">
+        Chris<br>
+        <a href="tel:5162325955">(516) 232-5955</a>
+      </div>
+    </div>
+    <a href="#contact" class="btn-primary">Free Estimate</a>
+  </div>
+</header>
+
+<!-- ─── HERO ─── -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="stream"></div>
+  <div class="stream"></div>
+  <div class="stream"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-dot"></span>
+      Long Island's Trusted Pressure Washing Experts
+    </div>
+
+    <h1>RESTORE<br>YOUR HOME'S<br><span class="accent">BEAUTY.</span></h1>
+
+    <p class="hero-sub">Professional Exterior Cleaning, Done Right.</p>
+
+    <p class="hero-desc">
+      From siding and driveways to decks and patios, Jet Tech Power Washing helps homeowners and businesses across Long Island remove dirt, algae, mold, and years of buildup — safely and effectively.
+    </p>
+
+    <div class="hero-trust">
+      <div class="trust-pill"><span class="trust-check">✓</span> Family-Owned &amp; Operated</div>
+      <div class="trust-pill"><span class="trust-check">✓</span> Licensed &amp; Insured</div>
+      <div class="trust-pill"><span class="trust-check">✓</span> Residential &amp; Commercial</div>
+      <div class="trust-pill"><span class="trust-check">✓</span> Free Estimates</div>
+    </div>
+
+    <div class="hero-ctas">
+      <a href="#contact" class="btn-primary btn-large">🚀 Request Free Estimate</a>
+      <a href="tel:5167765929" class="btn-outline">📞 Call Now</a>
+    </div>
+
+    <div class="hero-phones">
+      <span class="hero-phones-label">Call Directly</span>
+      <div class="hero-phone-item">
+        <div>
+          <div class="hero-phone-name">Frank</div>
+          <a href="tel:5167765929" class="hero-phone-num">(516) 776-5929</a>
+        </div>
+      </div>
+      <div class="hero-phone-item">
+        <div>
+          <div class="hero-phone-name">Chris</div>
+          <a href="tel:5162325955" class="hero-phone-num">(516) 232-5955</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="stat-box">
+      <div class="stat-num">500+</div>
+      <div class="stat-label">Jobs Completed</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">5★</div>
+      <div class="stat-label">Avg. Rating</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Satisfaction</div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave divider -->
+<div class="wave-divider" style="background: #F2F0ED; margin-top: -2px;">
+  <svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="height:60px;width:100%;">
+    <path d="M0,0 L0,40 Q360,70 720,40 Q1080,10 1440,40 L1440,0 Z" fill="#0A1628"/>
+  </svg>
+</div>
+
+<!-- ─── WHY CHOOSE JET TECH ─── -->
+<section class="why-section" id="about">
+  <div class="section-inner">
+    <div class="why-grid">
+      <div class="why-left">
+        <div class="section-eyebrow">Why Homeowners Choose Jet Tech</div>
+        <h2 class="section-title">Your Home Is One Of Your<br>Biggest Investments</h2>
+        <p class="section-desc">
+          Our professional pressure washing services help protect and enhance your property's appearance while increasing curb appeal. Whether you're preparing to sell, hosting guests, or simply want your property looking its best — our experienced team delivers reliable results every time.
+        </p>
+        <ul class="promise-list">
+          <li class="promise-item"><span class="promise-icon">💰</span>Honest Pricing</li>
+          <li class="promise-item"><span class="promise-icon">⚙️</span>Pro Equipment</li>
+          <li class="promise-item"><span class="promise-icon">🔍</span>Attention to Detail</li>
+          <li class="promise-item"><span class="promise-icon">⚡</span>Fast Response</li>
+          <li class="promise-item"><span class="promise-icon">🏆</span>100% Satisfaction</li>
+          <li class="promise-item"><span class="promise-icon">🛡️</span>Fully Insured</li>
+        </ul>
+      </div>
+
+      <div class="why-right">
+        <div class="why-card-stack">
+          <div class="why-feature-card">
+            <div class="why-feature-icon">🏠</div>
+            <div class="why-feature-text">
+              <h4>Protect Your Property Value</h4>
+              <p>Regular exterior cleaning prevents long-term damage from mold, algae, and grime — saving you thousands in repairs.</p>
+            </div>
+          </div>
+          <div class="why-feature-card">
+            <div class="why-feature-icon">✅</div>
+            <div class="why-feature-text">
+              <h4>Safe for Your Surfaces</h4>
+              <p>We use the right pressure and technique for every surface — no damage, just dramatic, lasting results.</p>
+            </div>
+          </div>
+          <div class="why-feature-card">
+            <div class="why-feature-icon">🤝</div>
+            <div class="why-feature-text">
+              <h4>Family-Owned, Community First</h4>
+              <p>As Long Island locals ourselves, your neighborhood's curb appeal matters to us just as much as it does to you.</p>
+            </div>
+          </div>
+          <div class="why-feature-card">
+            <div class="why-feature-icon">📞</div>
+            <div class="why-feature-text">
+              <h4>Show Up When We Say We Will</h4>
+              <p>On-time, every time. We respect your schedule and communicate clearly from estimate through job completion.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave divider -->
+<div class="wave-divider" style="background: #0A1628; margin-top: -2px;">
+  <svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="height:60px;width:100%;">
+    <path d="M0,0 L0,30 Q360,65 720,30 Q1080,-5 1440,30 L1440,0 Z" fill="#F2F0ED"/>
+  </svg>
+</div>
+
+<!-- ─── SERVICES ─── -->
+<section class="services-section" id="services">
+  <div class="section-inner">
+    <div class="services-header">
+      <div>
+        <div class="section-eyebrow" style="color:var(--jet-blue)">Exterior Cleaning Services</div>
+        <h2 class="section-title light">Everything Your<br>Property Needs</h2>
+      </div>
+      <a href="#contact" class="btn-primary">Get a Free Quote →</a>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card featured">
+        <div class="service-number">01</div>
+        <div class="service-icon-wrap">🏠</div>
+        <h3>House Washing</h3>
+        <p>Safely remove dirt, mildew, algae, and stains from vinyl siding, brick, stucco, and all exterior surfaces. Low-pressure soft wash option available.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-number">02</div>
+        <div class="service-icon-wrap">🛣️</div>
+        <h3>Driveway & Sidewalk Cleaning</h3>
+        <p>Eliminate years of dirt, oil stains, and grime to restore the clean, bright appearance of your concrete, pavers, and asphalt.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-number">03</div>
+        <div class="service-icon-wrap">🌿</div>
+        <h3>Deck & Patio Cleaning</h3>
+        <p>Bring your outdoor living spaces back to life. Professional deck and patio restoration removes discoloration and buildup without surface damage.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-number">04</div>
+        <div class="service-icon-wrap">🚧</div>
+        <h3>Fence Cleaning</h3>
+        <p>Remove discoloration, mold, and buildup from wood and vinyl fencing. Restore your fence's original color and extend its lifespan.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-number">05</div>
+        <div class="service-icon-wrap">☀️</div>
+        <h3>Outdoor Furniture Cleaning</h3>
+        <p>Refresh outdoor furniture and remove dirt, pollen, mildew, and weather-related buildup so your outdoor spaces shine all season long.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-number">06</div>
+        <div class="service-icon-wrap">🏢</div>
+        <h3>Commercial Pressure Washing</h3>
+        <p>Keep your storefront, office building, sidewalks, and commercial property looking professional and welcoming year-round.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Wave divider -->
+<div class="wave-divider" style="background: #F2F0ED; margin-top: -2px;">
+  <svg viewBox="0 0 1440 60" preserveAspectRatio="none" style="height:60px;width:100%;">
+    <path d="M0,60 L0,30 Q360,0 720,30 Q1080,60 1440,30 L1440,60 Z" fill="#0A1628"/>
+  </svg>
+</div>
+
+<!-- ─── BEFORE & AFTER ─── -->
+<section class="before-after-section" id="results">
+  <div class="section-inner">
+    <div class="ba-header">
+      <div class="section-eyebrow" style="justify-content:center;">Before &amp; After</div>
+      <h2 class="section-title">See The Difference<br>Professional Cleaning Makes</h2>
+      <p class="section-desc">Years of dirt, algae, mold, and weather damage make your property look older than it is. Our process delivers dramatic results that instantly improve curb appeal.</p>
+    </div>
+
+    <div class="ba-gallery">
+      <div class="ba-card">
+        <div class="ba-visual">
+          <div class="ba-before">
+            <span>BEFORE</span>
+            <span class="ba-before-sub">Siding Covered in Algae</span>
+          </div>
+          <div class="ba-after">
+            <span>AFTER</span>
+            <span class="ba-after-sub">Fresh &amp; Clean</span>
+          </div>
+          <div class="ba-divider"><div class="ba-divider-circle">⟺</div></div>
+        </div>
+        <div class="ba-info">
+          <h4>House Siding Wash</h4>
+          <p>Vinyl siding fully restored — algae, mold, and staining completely removed</p>
+        </div>
+      </div>
+
+      <div class="ba-card">
+        <div class="ba-visual">
+          <div class="ba-before">
+            <span>BEFORE</span>
+            <span class="ba-before-sub">10 Years of Grime</span>
+          </div>
+          <div class="ba-after">
+            <span>AFTER</span>
+            <span class="ba-after-sub">Like-New Concrete</span>
+          </div>
+          <div class="ba-divider"><div class="ba-divider-circle">⟺</div></div>
+        </div>
+        <div class="ba-info">
+          <h4>Driveway Deep Clean</h4>
+          <p>Oil stains and years of buildup removed — concrete returned to near-original color</p>
+        </div>
+      </div>
+
+      <div class="ba-card">
+        <div class="ba-visual">
+          <div class="ba-before">
+            <span>BEFORE</span>
+            <span class="ba-before-sub">Black Mold &amp; Buildup</span>
+          </div>
+          <div class="ba-after">
+            <span>AFTER</span>
+            <span class="ba-after-sub">Deck Restored</span>
+          </div>
+          <div class="ba-divider"><div class="ba-divider-circle">⟺</div></div>
+        </div>
+        <div class="ba-info">
+          <h4>Deck Restoration</h4>
+          <p>Wood grain revealed, mold eliminated — outdoor living space completely transformed</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── REVIEWS ─── -->
+<section class="reviews-section" id="reviews">
+  <div class="section-inner">
+    <div class="reviews-header">
+      <div class="section-eyebrow">Customer Reviews</div>
+      <h2 class="section-title light">What Long Island<br>Customers Are Saying</h2>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <span class="review-badge">⭐ Verified</span>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Jet Tech transformed our siding and driveway. The house honestly looked brand new when they finished. I couldn't believe it was the same home — absolutely incredible work."</p>
+        <div class="review-author">
+          <div class="review-avatar">SM</div>
+          <div class="review-author-info">
+            <strong>Sarah M.</strong>
+            <span>Homeowner · Nassau County</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <span class="review-badge">⭐ Verified</span>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Professional, friendly, and reasonably priced. They showed up on time and exceeded expectations. Communication was great from start to finish. Will definitely be calling them again."</p>
+        <div class="review-author">
+          <div class="review-avatar">MT</div>
+          <div class="review-author-info">
+            <strong>Michael T.</strong>
+            <span>Homeowner · Suffolk County</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <span class="review-badge">⭐ Verified</span>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Our deck had years of buildup and now it looks incredible. I had no idea it could look this good again. Highly recommend Jet Tech to anyone on Long Island."</p>
+        <div class="review-author">
+          <div class="review-avatar">JR</div>
+          <div class="review-author-info">
+            <strong>Jennifer R.</strong>
+            <span>Homeowner · Long Island</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SERVICE AREA ─── -->
+<section class="area-section" id="service-area">
+  <div class="section-inner">
+    <div class="area-inner">
+      <div class="area-map-placeholder">
+        <div class="county-dots">
+          <div class="county-pin" style="top: 45%; left: 28%;">
+            <div class="pin-dot"></div>
+            <div class="pin-label">Nassau Co.</div>
+          </div>
+          <div class="county-pin" style="top: 38%; left: 60%;">
+            <div class="pin-dot" style="animation-delay:0.8s"></div>
+            <div class="pin-label">Suffolk Co.</div>
+          </div>
+          <div class="county-pin" style="top: 62%; left: 45%;">
+            <div class="pin-dot" style="animation-delay:1.6s"></div>
+            <div class="pin-label">South Shore</div>
+          </div>
+        </div>
+        <span class="map-icon" style="z-index:1">📍</span>
+        <span class="map-text">LONG ISLAND, NY</span>
+        <span class="map-sub">Nassau County &amp; Suffolk County — fully covered</span>
+      </div>
+
+      <div class="area-right">
+        <div class="section-eyebrow">Service Area</div>
+        <h2 class="section-title">Proudly Serving<br>All of Long Island</h2>
+        <p class="section-desc">
+          Jet Tech Power Washing serves homeowners and businesses throughout Nassau County and Suffolk County. No matter the size of the project, we're committed to delivering professional results and outstanding customer service.
+        </p>
+
+        <div class="county-list">
+          <div class="county-item"><span class="county-icon">📍</span>Nassau County</div>
+          <div class="county-item"><span class="county-icon">📍</span>Suffolk County</div>
+          <div class="county-item"><span class="county-icon">📍</span>Hempstead</div>
+          <div class="county-item"><span class="county-icon">📍</span>Huntington</div>
+          <div class="county-item"><span class="county-icon">📍</span>Babylon</div>
+          <div class="county-item"><span class="county-icon">📍</span>Smithtown</div>
+          <div class="county-item"><span class="county-icon">📍</span>Islip</div>
+          <div class="county-item"><span class="county-icon">📍</span>&amp; Surrounding Areas</div>
+        </div>
+
+        <a href="#contact" class="btn-primary btn-large">Check If We Serve Your Area →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT / FORM ─── -->
+<section class="contact-section" id="contact">
+  <div class="section-inner">
+    <div class="contact-grid">
+      <div class="contact-left">
+        <div class="section-eyebrow" style="color:var(--jet-blue)">Get Your Free Estimate</div>
+        <h2 class="section-title light">Ready to Restore<br>Your Property?</h2>
+        <p class="section-desc light">
+          Fill out the form and a member of our team will contact you shortly with a no-obligation estimate. Most estimates returned within 24 hours.
+        </p>
+
+        <div class="contact-info-block">
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div class="contact-info-text">
+              <label>Frank</label>
+              <a href="tel:5167765929">(516) 776-5929</a>
+              <span>Call or text anytime</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div class="contact-info-text">
+              <label>Chris</label>
+              <a href="tel:5162325955">(516) 232-5955</a>
+              <span>Call or text anytime</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div class="contact-info-text">
+              <label>Service Area</label>
+              <span style="color:var(--white);font-size:1rem;font-weight:700;">Long Island, NY</span>
+              <span>Nassau &amp; Suffolk Counties</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="trust-badges">
+          <span class="trust-badge">🛡️ Licensed</span>
+          <span class="trust-badge">✅ Insured</span>
+          <span class="trust-badge">🏠 Family-Owned</span>
+          <span class="trust-badge">⭐ 5-Star Rated</span>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <div class="form-title">GET MY FREE ESTIMATE</div>
+        <p class="form-subtitle">No obligations. We'll respond within 24 hours.</p>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" placeholder="Your full name"/>
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" placeholder="(516) 000-0000"/>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="you@example.com"/>
+          </div>
+          <div class="form-group">
+            <label>Property Address</label>
+            <input type="text" placeholder="123 Main St, City"/>
+          </div>
+
+          <div class="form-group services-check-group">
+            <label class="group-label">Services Needed (check all that apply)</label>
+            <div class="check-options">
+              <label class="check-item"><input type="checkbox"/> <span>House Washing</span></label>
+              <label class="check-item"><input type="checkbox"/> <span>Driveway Cleaning</span></label>
+              <label class="check-item"><input type="checkbox"/> <span>Deck Cleaning</span></label>
+              <label class="check-item"><input type="checkbox"/> <span>Patio Cleaning</span></label>
+              <label class="check-item"><input type="checkbox"/> <span>Fence Cleaning</span></label>
+              <label class="check-item"><input type="checkbox"/> <span>Commercial</span></label>
+            </div>
+          </div>
+
+          <div class="form-group full">
+            <label>Tell Us About Your Project</label>
+            <textarea placeholder="Describe what you need done, the size of the area, any specific concerns..."></textarea>
+          </div>
+        </div>
+
+        <button class="btn-primary btn-large form-submit" onclick="handleSubmit(this)">
+          🚀 Get My Free Estimate
+        </button>
+        <p class="form-disclaimer">🔒 Your info is private. No spam, ever.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="logo">
+        <span class="logo-icon">💧</span>
+        JET TECH <span>&nbsp;POWER WASHING</span>
+      </a>
+      <p>Long Island's trusted pressure washing experts. Family-owned and operated, serving Nassau and Suffolk Counties with professional exterior cleaning services.</p>
+      <div class="trust-badges">
+        <span class="trust-badge">🛡️ Licensed</span>
+        <span class="trust-badge">✅ Insured</span>
+        <span class="trust-badge">🏠 Family-Owned</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="footer-heading">Services</div>
+      <ul class="footer-links">
+        <li><a href="#services">House Washing</a></li>
+        <li><a href="#services">Driveway Cleaning</a></li>
+        <li><a href="#services">Deck &amp; Patio Cleaning</a></li>
+        <li><a href="#services">Fence Cleaning</a></li>
+        <li><a href="#services">Furniture Cleaning</a></li>
+        <li><a href="#services">Commercial Washing</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="footer-heading">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:5167765929">Frank: (516) 776-5929</a></li>
+        <li><a href="tel:5162325955">Chris: (516) 232-5955</a></li>
+        <li><a href="#contact">Free Estimate Form</a></li>
+        <li><a href="#service-area">Service Area</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Jet Tech Power Washing · Long Island, NY · All Rights Reserved</p>
+    <div class="footer-bottom-badges">
+      <span class="footer-badge">🛡️ Licensed</span>
+      <span class="footer-badge">✅ Insured</span>
+      <span class="footer-badge">⭐ 5-Star Service</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ─── FLOATING CTA ─── -->
+<div class="floating-cta" id="floatingCta">
+  <a href="tel:5167765929" class="floating-btn" style="background:#112240; border: 1px solid rgba(30,144,255,0.3); box-shadow: 0 4px 20px rgba(0,0,0,0.4);">
+    📞 (516) 776-5929
+  </a>
+  <a href="#contact" class="floating-btn">
+    🚀 Free Estimate
+  </a>
+</div>
+
+<script>
+  // Floating CTA
+  const floatingCta = document.getElementById('floatingCta');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 500) {
+      floatingCta.classList.add('visible');
+    } else {
+      floatingCta.classList.remove('visible');
+    }
+  });
+
+  // Form submission
+  function handleSubmit(btn) {
+    const originalText = btn.innerHTML;
+    btn.innerHTML = '✅ Estimate Request Sent!';
+    btn.style.background = '#1a7a3e';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.innerHTML = originalText;
+      btn.style.background = '';
+      btn.disabled = false;
+    }, 4000);
+  }
+
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const id = link.getAttribute('href').slice(1);
+      const el = document.getElementById(id);
+      if (el) {
+        e.preventDefault();
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
